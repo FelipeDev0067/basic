@@ -10,4 +10,5 @@ Existe um arquivo "config" caso a as taxas internas ou taxas do detran atualizar
 depois dar um CTRL + S
 .
 .
-Sistema simpls 
+Sistema simples
+
